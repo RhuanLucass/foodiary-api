@@ -17,7 +17,7 @@
     "dotenv": "^17.2.3",
     "drizzle-kit": "^0.31.8",
     "prettier": "^3.8.1",
-    "serverless-offline": "^14.4.0",
+    "serverless-offline": "^14.8.5",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   },
